@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package>
+ <metadata>
+ <id>GuardX</id>
+ <version>1.0.0</version>
+ <authors>Daniel WOAGOU (@daniwxcode)</authors>
+ <license type="expression">MIT</license>
+ <projectUrl>https://github.com/daniwxcode/GuardX</projectUrl>
+ <repository type="git" url="https://github.com/daniwxcode/GuardX" />
+ <description>GuardX is a fast, lightweight, fluent guard clauses library for .NET.</description>
+ <tags>guard;validation;contracts;preconditions;dotnet;fluent</tags>
+ <readme>README.md</readme>
+ </metadata>
+</package>

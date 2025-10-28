@@ -1,7 +1,7 @@
 # GuardX
 
-[![Build](https://github.com/OWNER/REPO/actions/workflows/build-and-publish.yml/badge.svg?branch=main)](https://github.com/OWNER/REPO/actions/workflows/build-and-publish.yml)
-[![Coverage](https://codecov.io/gh/OWNER/REPO/branch/main/graph/badge.svg)](https://codecov.io/gh/OWNER/REPO)
+[![Build](https://github.com/daniwxcode/GuardX/actions/workflows/build-and-publish.yml/badge.svg?branch=main)](https://github.com/daniwxcode/GuardX/actions/workflows/build-and-publish.yml)
+[![Coverage](https://codecov.io/gh/daniwxcode/GuardX/branch/main/graph/badge.svg)](https://codecov.io/gh/daniwxcode/GuardX)
 [![NuGet](https://img.shields.io/nuget/v/GuardX.svg)](https://www.nuget.org/packages/GuardX)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 

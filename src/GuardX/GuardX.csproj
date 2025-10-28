@@ -12,9 +12,9 @@
     <Description>GuardX is a lightweight, fast, analyzers-backed guard/validation library for .NET with ASP.NET Core extensions.</Description>
     <PackageTags>guard;validation;contracts;preconditions;dotnet;aspnetcore</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/OWNER/REPO</RepositoryUrl>
+    <RepositoryUrl>https://github.com/daniwxcode/GuardX</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageProjectUrl>https://github.com/OWNER/REPO</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/daniwxcode/GuardX</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <IncludeSymbols>true</IncludeSymbols>
