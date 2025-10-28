@@ -1,0 +1,54 @@
+# See https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+artifacts/
+TestResults/
+*.svclog
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+**/packages/*
+!**/packages/build/
+
+# VS Code
+.vscode/
+.history/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# DotCover
+*.dotCover
+
+# Others
+*.DS_Store
+*.orig
+*.cache
+*.bak
+*.tmp
+*.swp
+~$*
+
+# Coverage
+coverage*
+**/coverage.cobertura.xml
+.coverage
+.coveragexml
